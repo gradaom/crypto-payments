@@ -2,7 +2,7 @@
   "type": "module",
   "name": "krakenchallenge",
   "version": "1.0.0",
-  "description": "A Node.js app that will filter out valid transactions from given JSON files containging a list of transactions returned from running bitcoind’s rpc call `listsinceblock`. The app uses MongoDB clusters to store data.",
+  "description": "A Node.js app that will filter out valid transactions from given JSON files containging a list of transactions returned from running bitcoind\u2019s rpc call `listsinceblock`. The app uses MongoDB clusters to store data.",
   "main": "index.js",
   "repository": {
     "type": "git",
@@ -24,7 +24,8 @@
   },
   "homepage": "https://github.com/abuaesh/KrakenChallenge#readme",
   "scripts": {
-    "build": ""
+    "build": "node init && ",
+    "start": "node init && ts-node app.ts"
   },
   "dependencies": {
     "@babel/cli": "^7.0.0-beta.46",
@@ -38,9 +39,18 @@
     "babel-preset-env": "^1.7.0",
     "babel-preset-stage-0": "^6.24.1",
     "bitcoin-address-validation": "^1.0.2",
-    "dotenv": "^8.2.0",
+    "dotenv": "^8.6.0",
+    "express": "^4.17.1",
     "fs": "0.0.1-security",
-    "mongodb": "^3.6.0",
+    "mongodb": "^3.7.0",
+    "node-fetch": "^3.3.2",
+    "pg": "^8.7.1",
+    "ts-node": "^10.2.1",
+    "typescript": "^4.4.3",
     "wallet-address-validator": "^0.2.4"
+  },
+  "devDependencies": {
+    "@types/mongodb": "^4.0.7",
+    "@types/node": "^16.9.1"
   }
 }

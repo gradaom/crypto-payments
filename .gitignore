@@ -54,6 +54,8 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
 
 ~$*.pptx
+
+test.js
+config.bat

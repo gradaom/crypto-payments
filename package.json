@@ -24,8 +24,8 @@
   },
   "homepage": "https://github.com/abuaesh/KrakenChallenge#readme",
   "scripts": {
-    "build": "node init && ",
-    "start": "node init && ts-node app.ts"
+    "build": "",
+    "start": "ts-node app.ts"
   },
   "dependencies": {
     "@babel/cli": "^7.0.0-beta.46",

@@ -40,7 +40,7 @@
     "babel-preset-stage-0": "^6.24.1",
     "bitcoin-address-validation": "^1.0.2",
     "dotenv": "^8.6.0",
-    "express": "^4.17.1",
+    "express": "^4.22.3",
     "fs": "0.0.1-security",
     "mongodb": "^3.7.0",
     "node-fetch": "^3.3.2",
